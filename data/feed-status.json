@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-28 14:53 UTC",
-  "checked_date": "2026-11-28",
+  "checked_at": "2026-11-29 14:52 UTC",
+  "checked_date": "2026-11-29",
   "total": 52,
-  "online": 52,
-  "offline": 0,
+  "online": 51,
+  "offline": 1,
   "results": [
     {
       "id": "threatfox-recent",
@@ -11,7 +11,7 @@
       "check_url": "https://threatfox.abuse.ch/",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 250,
+      "response_ms": 256,
       "last_modified": null,
       "format_check": "HTML page",
       "error": null
@@ -22,7 +22,7 @@
       "check_url": "https://urlhaus.abuse.ch/",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 257,
+      "response_ms": 183,
       "last_modified": null,
       "format_check": "HTML page",
       "error": null
@@ -33,7 +33,7 @@
       "check_url": "https://bazaar.abuse.ch/",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 234,
+      "response_ms": 209,
       "last_modified": null,
       "format_check": "HTML page",
       "error": null
@@ -44,7 +44,7 @@
       "check_url": "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 167,
+      "response_ms": 70,
       "last_modified": "2026-06-30 04:53 UTC",
       "format_check": "OK (1+ rows)",
       "error": null
@@ -53,12 +53,12 @@
       "id": "sslbl-ip",
       "name": "SSL Blacklist (abuse.ch)",
       "check_url": "https://sslbl.abuse.ch/blacklist/sslipblacklist.txt",
-      "status": "Online",
-      "http_status": 200,
-      "response_ms": 191,
-      "last_modified": "2026-06-30 04:53 UTC",
-      "format_check": "Header only",
-      "error": null
+      "status": "Offline",
+      "http_status": null,
+      "response_ms": 15088,
+      "last_modified": null,
+      "format_check": "Timeout",
+      "error": "Timeout"
     },
     {
       "id": "alienvault-otx",
@@ -66,7 +66,7 @@
       "check_url": "https://otx.alienvault.com/api/v1/pulses/subscribed",
       "status": "Online (Auth/Rate-Limit)",
       "http_status": 403,
-      "response_ms": 138,
+      "response_ms": 195,
       "last_modified": null,
       "format_check": "HTTP 403",
       "error": null
@@ -77,7 +77,7 @@
       "check_url": "https://www.abuseipdb.com/",
       "status": "Online (Auth/Rate-Limit)",
       "http_status": 403,
-      "response_ms": 82,
+      "response_ms": 87,
       "last_modified": null,
       "format_check": "HTTP 403",
       "error": null
@@ -88,7 +88,7 @@
       "check_url": "https://www.spamhaus.org/drop/drop.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 81,
+      "response_ms": 75,
       "last_modified": "2026-11-28 12:09 UTC",
       "format_check": "OK (1727+ rows)",
       "error": null
@@ -110,7 +110,7 @@
       "check_url": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 141,
+      "response_ms": 112,
       "last_modified": "2026-11-27 21:25 UTC",
       "format_check": "OK (577+ rows)",
       "error": null
@@ -121,9 +121,9 @@
       "check_url": "https://cinsscore.com/list/ci-badguys.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 218,
-      "last_modified": "2026-11-28 14:04 UTC",
-      "format_check": "OK (4831+ rows)",
+      "response_ms": 249,
+      "last_modified": "2026-11-29 14:04 UTC",
+      "format_check": "OK (4822+ rows)",
       "error": null
     },
     {
@@ -132,9 +132,9 @@
       "check_url": "https://lists.blocklist.de/lists/all.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 168,
-      "last_modified": "2026-11-28 14:48 UTC",
-      "format_check": "OK (4485+ rows)",
+      "response_ms": 70,
+      "last_modified": "2026-11-29 14:36 UTC",
+      "format_check": "OK (4480+ rows)",
       "error": null
     },
     {
@@ -143,9 +143,9 @@
       "check_url": "https://lists.blocklist.de/lists/ssh.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 102,
-      "last_modified": "2026-11-28 14:48 UTC",
-      "format_check": "OK (4155+ rows)",
+      "response_ms": 31,
+      "last_modified": "2026-11-29 14:36 UTC",
+      "format_check": "OK (4255+ rows)",
       "error": null
     },
     {
@@ -154,9 +154,9 @@
       "check_url": "https://lists.blocklist.de/lists/apache.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 94,
-      "last_modified": "2026-11-28 14:42 UTC",
-      "format_check": "OK (4382+ rows)",
+      "response_ms": 32,
+      "last_modified": "2026-11-29 14:36 UTC",
+      "format_check": "OK (4451+ rows)",
       "error": null
     },
     {
@@ -165,7 +165,7 @@
       "check_url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 31,
+      "response_ms": 18,
       "last_modified": null,
       "format_check": "OK (4115+ rows)",
       "error": null
@@ -176,9 +176,9 @@
       "check_url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level2.netset",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 26,
+      "response_ms": 20,
       "last_modified": null,
-      "format_check": "OK (4725+ rows)",
+      "format_check": "OK (4707+ rows)",
       "error": null
     },
     {
@@ -187,9 +187,9 @@
       "check_url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level3.netset",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 31,
+      "response_ms": 10,
       "last_modified": null,
-      "format_check": "OK (4731+ rows)",
+      "format_check": "OK (4724+ rows)",
       "error": null
     },
     {
@@ -198,8 +198,8 @@
       "check_url": "https://feeds.dshield.org/block.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 221,
-      "last_modified": "2026-11-28 14:44 UTC",
+      "response_ms": 206,
+      "last_modified": "2026-11-29 14:44 UTC",
       "format_check": "OK (20+ rows)",
       "error": null
     },
@@ -209,9 +209,9 @@
       "check_url": "https://blocklist.greensnow.co/greensnow.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 556,
-      "last_modified": "2026-11-28 14:53 UTC",
-      "format_check": "OK (2313+ rows)",
+      "response_ms": 521,
+      "last_modified": "2026-11-29 14:52 UTC",
+      "format_check": "OK (2463+ rows)",
       "error": null
     },
     {
@@ -220,9 +220,9 @@
       "check_url": "https://www.binarydefense.com/banlist.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 225,
-      "last_modified": "2026-11-27 23:58 UTC",
-      "format_check": "OK (1286+ rows)",
+      "response_ms": 277,
+      "last_modified": "2026-11-28 23:59 UTC",
+      "format_check": "OK (509+ rows)",
       "error": null
     },
     {
@@ -231,9 +231,9 @@
       "check_url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 31,
+      "response_ms": 15,
       "last_modified": null,
-      "format_check": "OK (4645+ rows)",
+      "format_check": "OK (4690+ rows)",
       "error": null
     },
     {
@@ -242,9 +242,9 @@
       "check_url": "https://check.torproject.org/torbulkexitlist",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 447,
-      "last_modified": "2026-11-28 14:47 UTC",
-      "format_check": "OK (1263+ rows)",
+      "response_ms": 363,
+      "last_modified": "2026-11-29 14:47 UTC",
+      "format_check": "OK (1260+ rows)",
       "error": null
     },
     {
@@ -253,7 +253,7 @@
       "check_url": "https://www.talosintelligence.com/documents/ip-blacklist",
       "status": "Online (Auth/Rate-Limit)",
       "http_status": 403,
-      "response_ms": 76,
+      "response_ms": 58,
       "last_modified": null,
       "format_check": "HTTP 403",
       "error": null
@@ -264,9 +264,9 @@
       "check_url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/stopforumspam_7d.ipset",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 58,
+      "response_ms": 85,
       "last_modified": null,
-      "format_check": "OK (4781+ rows)",
+      "format_check": "OK (4770+ rows)",
       "error": null
     },
     {
@@ -275,7 +275,7 @@
       "check_url": "https://raw.githubusercontent.com/davidonzo/Threat-Intel/master/lists/latestips.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 68,
+      "response_ms": 47,
       "last_modified": null,
       "format_check": "OK (4398+ rows)",
       "error": null
@@ -286,7 +286,7 @@
       "check_url": "https://raw.githubusercontent.com/davidonzo/Threat-Intel/master/lists/latestdomains.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 57,
+      "response_ms": 54,
       "last_modified": null,
       "format_check": "OK (133+ rows)",
       "error": null
@@ -297,7 +297,7 @@
       "check_url": "https://raw.githubusercontent.com/davidonzo/Threat-Intel/master/lists/latesturls.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 86,
+      "response_ms": 42,
       "last_modified": null,
       "format_check": "OK (1968+ rows)",
       "error": null
@@ -308,7 +308,7 @@
       "check_url": "https://openphish.com/feed.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 454,
+      "response_ms": 422,
       "last_modified": null,
       "format_check": "OK (300+ rows)",
       "error": null
@@ -319,7 +319,7 @@
       "check_url": "https://phishtank.org/",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 285,
+      "response_ms": 238,
       "last_modified": null,
       "format_check": "HTML page",
       "error": null
@@ -330,9 +330,9 @@
       "check_url": "https://hole.cert.pl/domains/v2/domains.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 558,
-      "last_modified": "2026-11-28 14:50 UTC",
-      "format_check": "OK (3094+ rows)",
+      "response_ms": 557,
+      "last_modified": "2026-11-29 14:50 UTC",
+      "format_check": "OK (3089+ rows)",
       "error": null
     },
     {
@@ -341,7 +341,7 @@
       "check_url": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 38,
+      "response_ms": 41,
       "last_modified": null,
       "format_check": "OK (2325+ rows)",
       "error": null
@@ -352,9 +352,9 @@
       "check_url": "https://phishing.army/download/phishing_army_blocklist.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 379,
-      "last_modified": "2026-11-28 14:01 UTC",
-      "format_check": "OK (2935+ rows)",
+      "response_ms": 318,
+      "last_modified": "2026-11-29 14:00 UTC",
+      "format_check": "OK (2956+ rows)",
       "error": null
     },
     {
@@ -363,9 +363,9 @@
       "check_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.mini-onlydomains.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 56,
+      "response_ms": 40,
       "last_modified": null,
-      "format_check": "OK (2305+ rows)",
+      "format_check": "OK (2292+ rows)",
       "error": null
     },
     {
@@ -374,7 +374,7 @@
       "check_url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 33,
+      "response_ms": 67,
       "last_modified": null,
       "format_check": "OK (2116+ rows)",
       "error": null
@@ -385,8 +385,8 @@
       "check_url": "https://threatview.io/Downloads/DOMAIN-High-Confidence-Feed.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 544,
-      "last_modified": "2026-11-28 02:59 UTC",
+      "response_ms": 603,
+      "last_modified": "2026-11-29 03:01 UTC",
       "format_check": "OK (4016+ rows)",
       "error": null
     },
@@ -396,9 +396,9 @@
       "check_url": "https://threatview.io/Downloads/IP-High-Confidence-Feed.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 529,
-      "last_modified": "2026-11-28 02:59 UTC",
-      "format_check": "OK (4485+ rows)",
+      "response_ms": 531,
+      "last_modified": "2026-11-29 03:01 UTC",
+      "format_check": "OK (4505+ rows)",
       "error": null
     },
     {
@@ -407,9 +407,9 @@
       "check_url": "https://threatview.io/Downloads/MD5-HASH-ALL.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 342,
-      "last_modified": "2026-11-28 02:59 UTC",
-      "format_check": "OK (48+ rows)",
+      "response_ms": 405,
+      "last_modified": "2026-11-29 03:01 UTC",
+      "format_check": "OK (15+ rows)",
       "error": null
     },
     {
@@ -418,9 +418,9 @@
       "check_url": "https://raw.githubusercontent.com/romainmarcoux/malicious-ip/main/full-40k.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 28,
+      "response_ms": 64,
       "last_modified": null,
-      "format_check": "OK (4470+ rows)",
+      "format_check": "OK (4472+ rows)",
       "error": null
     },
     {
@@ -429,8 +429,8 @@
       "check_url": "https://www.circl.lu/doc/misp/feed-osint/manifest.json",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 1917,
-      "last_modified": "2026-11-28 10:42 UTC",
+      "response_ms": 511,
+      "last_modified": "2026-11-29 07:46 UTC",
       "format_check": "JSON stream",
       "error": null
     },
@@ -440,7 +440,7 @@
       "check_url": "https://www.botvrij.eu/data/ioclist.ip-dst.raw",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 81,
+      "response_ms": 62,
       "last_modified": "2026-02-03 07:58 UTC",
       "format_check": "OK (4+ rows)",
       "error": null
@@ -451,8 +451,8 @@
       "check_url": "https://api.tweetfeed.live/v1/today",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 257,
-      "last_modified": "2026-11-28 14:30 UTC",
+      "response_ms": 247,
+      "last_modified": "2026-11-29 14:00 UTC",
       "format_check": "Valid JSON",
       "error": null
     },
@@ -462,7 +462,7 @@
       "check_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 304,
+      "response_ms": 217,
       "last_modified": "2026-11-27 18:03 UTC",
       "format_check": "JSON stream",
       "error": null
@@ -473,7 +473,7 @@
       "check_url": "https://api.first.org/data/v1/epss?cve=CVE-2024-3094",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 247,
+      "response_ms": 231,
       "last_modified": null,
       "format_check": "Valid JSON",
       "error": null
@@ -484,7 +484,7 @@
       "check_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 67,
+      "response_ms": 44,
       "last_modified": null,
       "format_check": "Valid JSON",
       "error": null
@@ -495,7 +495,7 @@
       "check_url": "https://api.osv.dev/v1/vulns/GHSA-jfh8-c2jp-5v3q",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 81,
+      "response_ms": 171,
       "last_modified": null,
       "format_check": "Valid JSON",
       "error": null
@@ -506,8 +506,8 @@
       "check_url": "https://internetdb.shodan.io/1.1.1.1",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 37,
-      "last_modified": "2026-11-28 02:30 UTC",
+      "response_ms": 96,
+      "last_modified": "2026-11-29 10:31 UTC",
       "format_check": "Valid JSON",
       "error": null
     },
@@ -517,7 +517,7 @@
       "check_url": "https://api.greynoise.io/ping",
       "status": "Online (Auth/Rate-Limit)",
       "http_status": 401,
-      "response_ms": 87,
+      "response_ms": 84,
       "last_modified": null,
       "format_check": "HTTP 401",
       "error": null
@@ -528,7 +528,7 @@
       "check_url": "https://api.ransomware.live/v2/recentvictims",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 471,
+      "response_ms": 711,
       "last_modified": null,
       "format_check": "JSON stream",
       "error": null
@@ -539,7 +539,7 @@
       "check_url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/index.json",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 58,
+      "response_ms": 47,
       "last_modified": null,
       "format_check": "Valid JSON",
       "error": null
@@ -550,7 +550,7 @@
       "check_url": "https://malpedia.caad.fkie.fraunhofer.de/api/get/version",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 11960,
+      "response_ms": 10167,
       "last_modified": null,
       "format_check": "Valid JSON",
       "error": null
@@ -561,7 +561,7 @@
       "check_url": "https://yaraify.abuse.ch/",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 289,
+      "response_ms": 226,
       "last_modified": null,
       "format_check": "HTML page",
       "error": null
@@ -572,7 +572,7 @@
       "check_url": "https://rules.emergingthreats.net/open/suricata-7.0.3/version.txt",
       "status": "Online",
       "http_status": 200,
-      "response_ms": 106,
+      "response_ms": 15,
       "last_modified": "2026-11-27 21:25 UTC",
       "format_check": "OK (1+ rows)",
       "error": null
