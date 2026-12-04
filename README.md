@@ -3,7 +3,7 @@
 A directory of threat intelligence tools, platforms, APIs, and feeds for security engineers, SOC analysts, and system administrators. Each entry lists supported data formats (JSON, CSV, STIX, TAXII, MISP), API key requirements, free tier limits, commercial use terms, integrations, and self-hosting options.
 
 <!-- START:STATS -->
-Catalog size: 106 threat intelligence tools, 18 threat intelligence platforms, and 52 threat intelligence feeds (52/52 feeds reachable as of 2026-12-03 06:00 UTC).
+Catalog size: 106 threat intelligence tools, 18 threat intelligence platforms, and 52 threat intelligence feeds (52/52 feeds reachable as of 2026-12-04 14:11 UTC).
 <!-- END:STATS -->
 
 ## Quick comparison of popular threat intelligence tools
@@ -46,58 +46,58 @@ Endpoint reachability does not prove that indicators inside a feed are fresh or 
 <!-- START:FEED_STATUS -->
 | Feed | Status | Response | Last-Modified header | Format check | Formats | API key |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ThreatFox (abuse.ch)](https://threatfox.abuse.ch/) | Online | 255 ms | - | HTML page | JSON, CSV, STIX | None (exports) / Free key (API) |
-| [URLhaus (abuse.ch)](https://urlhaus.abuse.ch/) | Online | 378 ms | - | HTML page | CSV, TXT, RPZ | None (exports) / Free key (API) |
-| [MalwareBazaar Recent (abuse.ch)](https://bazaar.abuse.ch/) | Online | 420 ms | - | HTML page | CSV, JSON, TXT | None (exports) / Free key (API) |
-| [Feodo Tracker IP Blocklist (abuse.ch)](https://feodotracker.abuse.ch/) | Online | 250 ms | 2026-06-30 04:53 UTC | OK (1+ rows) | TXT, CSV, JSON | None |
-| [SSL Blacklist (abuse.ch)](https://sslbl.abuse.ch/) | Online | 138 ms | 2026-06-30 04:53 UTC | Header only | TXT, CSV, Suricata | None |
-| [AlienVault OTX](https://otx.alienvault.com/) | Online (Auth/Rate-Limit) | 243 ms | - | HTTP 403 | JSON, CSV, STIX | Required (free) |
-| [AbuseIPDB Blacklist](https://www.abuseipdb.com/) | Online (Auth/Rate-Limit) | 115 ms | - | HTTP 403 | JSON, TXT | Required (free tier) |
-| [Spamhaus DROP](https://www.spamhaus.org/blocklists/do-not-route-or-peer/) | Online | 143 ms | 2026-12-02 13:09 UTC | OK (1758+ rows) | TXT, JSON | None |
-| [Spamhaus DROPv6](https://www.spamhaus.org/blocklists/do-not-route-or-peer/) | Online | 137 ms | 2026-11-20 09:32 UTC | OK (90+ rows) | TXT, JSON | None |
-| [Emerging Threats Compromised IPs](https://rules.emergingthreats.net/) | Online | 417 ms | 2026-12-02 22:02 UTC | OK (618+ rows) | TXT | None |
-| [CINSscore CI Army Badguys](https://cinsscore.com/) | Online | 152 ms | 2026-12-03 05:04 UTC | OK (4801+ rows) | TXT | None |
-| [Blocklist.de All Attackers](https://www.blocklist.de/en/export.html) | Online | 215 ms | 2026-12-03 05:48 UTC | OK (4488+ rows) | TXT | None |
-| [Blocklist.de SSH Brute Force](https://www.blocklist.de/en/export.html) | Online | 87 ms | 2026-12-03 05:48 UTC | OK (4230+ rows) | TXT | None |
-| [Blocklist.de Apache / Web Attackers](https://www.blocklist.de/en/export.html) | Online | 79 ms | 2026-12-03 05:48 UTC | OK (4514+ rows) | TXT | None |
-| [FireHOL Level 1](https://iplists.firehol.org/) | Online | 78 ms | - | OK (4113+ rows) | TXT (netset) | None |
-| [FireHOL Level 2](https://iplists.firehol.org/) | Online | 77 ms | - | OK (4687+ rows) | TXT (netset) | None |
-| [FireHOL Level 3](https://iplists.firehol.org/) | Online | 76 ms | - | OK (4715+ rows) | TXT (netset) | None |
-| [SANS ISC DShield Top Attackers](https://www.dshield.org/) | Online | 119 ms | 2026-12-03 05:44 UTC | OK (20+ rows) | TXT | None |
-| [GreenSnow IP Blocklist](https://greensnow.co/) | Online | 4410 ms | 2026-12-03 06:00 UTC | OK (2603+ rows) | TXT | None |
-| [Binary Defense Artillery Banlist](https://www.binarydefense.com/) | Online | 570 ms | 2026-12-02 23:56 UTC | OK (1221+ rows) | TXT | None |
-| [IPsum (Level 3+ Aggregated)](https://github.com/stamparm/ipsum) | Online | 78 ms | - | OK (4663+ rows) | TXT | None |
-| [Tor Project Bulk Exit List](https://check.torproject.org/) | Online | 1986 ms | 2026-12-03 05:47 UTC | OK (1278+ rows) | TXT | None |
-| [Cisco Talos IP Blacklist](https://talosintelligence.com/) | Online (Auth/Rate-Limit) | 119 ms | - | HTTP 403 | TXT | None |
-| [StopForumSpam Toxic IPs (7d)](https://www.stopforumspam.com/) | Online | 80 ms | - | OK (4759+ rows) | TXT | None |
-| [DigitalSide Threat-Intel IPs](https://osint.digitalside.it/) | Online | 127 ms | - | OK (4398+ rows) | TXT, CSV, MISP | None |
-| [DigitalSide Threat-Intel Domains](https://osint.digitalside.it/) | Online | 99 ms | - | OK (133+ rows) | TXT, CSV, MISP | None |
-| [DigitalSide Threat-Intel URLs](https://osint.digitalside.it/) | Online | 207 ms | - | OK (1968+ rows) | TXT, CSV, MISP | None |
-| [OpenPhish Community Feed](https://openphish.com/) | Online | 593 ms | - | OK (300+ rows) | TXT | None |
-| [PhishTank Verified Phishing](https://phishtank.org/) | Online | 212 ms | - | HTML page | JSON, CSV, XML | Optional (free key recommended) |
-| [CERT.pl Phishing Warning List](https://cert.pl/en/warning-list/) | Online | 891 ms | 2026-12-03 06:00 UTC | OK (3107+ rows) | TXT, JSON, CSV | None |
-| [Phishing.Database Active Domains](https://github.com/Phishing-Database/Phishing.Database) | Online | 155 ms | - | OK (2325+ rows) | TXT | None |
-| [Phishing Army Blocklist](https://phishing.army/) | Online | 296 ms | 2026-12-03 05:00 UTC | OK (2979+ rows) | TXT | None |
-| [HaGeZi Threat Intelligence Feeds (Mini)](https://github.com/hagezi/dns-blocklists) | Online | 80 ms | - | OK (2272+ rows) | TXT, RPZ, Hosts | None |
-| [StevenBlack Malware & Adware Hosts](https://github.com/StevenBlack/hosts) | Online | 75 ms | - | OK (2116+ rows) | Hosts, TXT | None |
-| [ThreatView.io Malicious Domains](https://threatview.io/) | Online | 16943 ms | 2026-12-03 03:00 UTC | OK (4016+ rows) | TXT | None |
-| [ThreatView.io High-Confidence IPs](https://threatview.io/) | Online | 15186 ms | 2026-12-03 03:00 UTC | OK (4490+ rows) | TXT | None |
-| [ThreatView.io Malware MD5 Hashes](https://threatview.io/) | Online | 7603 ms | 2026-12-03 03:00 UTC | OK (189+ rows) | TXT | None |
-| [Malicious IP (romainmarcoux 40k)](https://github.com/romainmarcoux/malicious-ip) | Online | 86 ms | - | OK (4463+ rows) | TXT | None |
-| [CIRCL OSINT MISP Feed](https://www.circl.lu/doc/misp/feed-osint/) | Online | 5540 ms | 2026-12-02 20:05 UTC | JSON stream | MISP JSON | None |
-| [Botvrij.eu IOC Lists](https://www.botvrij.eu/) | Online | 267 ms | 2026-02-03 07:58 UTC | OK (4+ rows) | TXT, MISP JSON | None |
-| [TweetFeed Live IOCs](https://tweetfeed.live/) | Online | 260 ms | 2026-12-03 04:30 UTC | Valid JSON | JSON, CSV | None |
-| [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Online | 210 ms | 2026-11-30 19:44 UTC | JSON stream | JSON, CSV | None |
-| [FIRST EPSS Probability Feed](https://www.first.org/epss/) | Online | 1029 ms | - | Valid JSON | JSON, CSV | None |
-| [NIST NVD CVE API 2.0](https://nvd.nist.gov/developers/vulnerabilities) | Online | 8597 ms | - | Valid JSON | JSON | Optional (higher quota) |
-| [OSV.dev Vulnerability API](https://osv.dev/) | Online | 169 ms | - | Valid JSON | JSON | None |
-| [Shodan InternetDB API](https://internetdb.shodan.io/) | Online | 115 ms | 2026-12-02 18:35 UTC | Valid JSON | JSON | None |
-| [GreyNoise Community API](https://docs.greynoise.io/reference/get_v3-community-ip) | Online (Auth/Rate-Limit) | 213 ms | - | HTTP 401 | JSON | Optional (free key for 50/wk) |
-| [Ransomware.live Victims API](https://www.ransomware.live/) | Online | 946 ms | - | JSON stream | JSON, RSS | None (public endpoints) |
-| [MITRE ATT&CK Enterprise STIX](https://attack.mitre.org/) | Online | 110 ms | - | Valid JSON | STIX, JSON | None |
-| [Malpedia Public API](https://malpedia.caad.fkie.fraunhofer.de/) | Online | 13990 ms | - | Valid JSON | JSON, YARA | None (metadata) / Vetted (samples) |
-| [YARAify (abuse.ch)](https://yaraify.abuse.ch/) | Online | 272 ms | - | HTML page | JSON, YARA | Free Auth-Key for API |
-| [Proofpoint Emerging Threats Open Rules](https://rules.emergingthreats.net/open/) | Online | 242 ms | 2026-12-02 22:02 UTC | OK (1+ rows) | Suricata, Snort | None |
+| [ThreatFox (abuse.ch)](https://threatfox.abuse.ch/) | Online | 122 ms | - | HTML page | JSON, CSV, STIX | None (exports) / Free key (API) |
+| [URLhaus (abuse.ch)](https://urlhaus.abuse.ch/) | Online | 196 ms | - | HTML page | CSV, TXT, RPZ | None (exports) / Free key (API) |
+| [MalwareBazaar Recent (abuse.ch)](https://bazaar.abuse.ch/) | Online | 152 ms | - | HTML page | CSV, JSON, TXT | None (exports) / Free key (API) |
+| [Feodo Tracker IP Blocklist (abuse.ch)](https://feodotracker.abuse.ch/) | Online | 31 ms | 2026-06-30 04:53 UTC | OK (1+ rows) | TXT, CSV, JSON | None |
+| [SSL Blacklist (abuse.ch)](https://sslbl.abuse.ch/) | Online | 140 ms | 2026-06-30 04:53 UTC | Header only | TXT, CSV, Suricata | None |
+| [AlienVault OTX](https://otx.alienvault.com/) | Online (Auth/Rate-Limit) | 75 ms | - | HTTP 403 | JSON, CSV, STIX | Required (free) |
+| [AbuseIPDB Blacklist](https://www.abuseipdb.com/) | Online (Auth/Rate-Limit) | 20 ms | - | HTTP 403 | JSON, TXT | Required (free tier) |
+| [Spamhaus DROP](https://www.spamhaus.org/blocklists/do-not-route-or-peer/) | Online | 39 ms | 2026-12-04 13:25 UTC | OK (1761+ rows) | TXT, JSON | None |
+| [Spamhaus DROPv6](https://www.spamhaus.org/blocklists/do-not-route-or-peer/) | Online | 38 ms | 2026-12-04 13:23 UTC | OK (90+ rows) | TXT, JSON | None |
+| [Emerging Threats Compromised IPs](https://rules.emergingthreats.net/) | Online | 21 ms | 2026-12-04 02:40 UTC | OK (622+ rows) | TXT | None |
+| [CINSscore CI Army Badguys](https://cinsscore.com/) | Online | 193 ms | 2026-12-04 14:04 UTC | OK (4807+ rows) | TXT | None |
+| [Blocklist.de All Attackers](https://www.blocklist.de/en/export.html) | Online | 32 ms | 2026-12-04 13:54 UTC | OK (4498+ rows) | TXT | None |
+| [Blocklist.de SSH Brute Force](https://www.blocklist.de/en/export.html) | Online | 35 ms | 2026-12-04 13:54 UTC | OK (4205+ rows) | TXT | None |
+| [Blocklist.de Apache / Web Attackers](https://www.blocklist.de/en/export.html) | Online | 31 ms | 2026-12-04 13:54 UTC | OK (4533+ rows) | TXT | None |
+| [FireHOL Level 1](https://iplists.firehol.org/) | Online | 13 ms | - | OK (4113+ rows) | TXT (netset) | None |
+| [FireHOL Level 2](https://iplists.firehol.org/) | Online | 12 ms | - | OK (4713+ rows) | TXT (netset) | None |
+| [FireHOL Level 3](https://iplists.firehol.org/) | Online | 12 ms | - | OK (4715+ rows) | TXT (netset) | None |
+| [SANS ISC DShield Top Attackers](https://www.dshield.org/) | Online | 37 ms | 2026-12-04 13:44 UTC | OK (20+ rows) | TXT | None |
+| [GreenSnow IP Blocklist](https://greensnow.co/) | Online | 455 ms | 2026-12-04 14:11 UTC | OK (1946+ rows) | TXT | None |
+| [Binary Defense Artillery Banlist](https://www.binarydefense.com/) | Online | 81 ms | 2026-12-03 23:56 UTC | OK (726+ rows) | TXT | None |
+| [IPsum (Level 3+ Aggregated)](https://github.com/stamparm/ipsum) | Online | 12 ms | - | OK (4692+ rows) | TXT | None |
+| [Tor Project Bulk Exit List](https://check.torproject.org/) | Online | 351 ms | 2026-12-04 13:47 UTC | OK (1286+ rows) | TXT | None |
+| [Cisco Talos IP Blacklist](https://talosintelligence.com/) | Online (Auth/Rate-Limit) | 29 ms | - | HTTP 403 | TXT | None |
+| [StopForumSpam Toxic IPs (7d)](https://www.stopforumspam.com/) | Online | 24 ms | - | OK (4758+ rows) | TXT | None |
+| [DigitalSide Threat-Intel IPs](https://osint.digitalside.it/) | Online | 65 ms | - | OK (4398+ rows) | TXT, CSV, MISP | None |
+| [DigitalSide Threat-Intel Domains](https://osint.digitalside.it/) | Online | 39 ms | - | OK (133+ rows) | TXT, CSV, MISP | None |
+| [DigitalSide Threat-Intel URLs](https://osint.digitalside.it/) | Online | 84 ms | - | OK (1968+ rows) | TXT, CSV, MISP | None |
+| [OpenPhish Community Feed](https://openphish.com/) | Online | 415 ms | - | OK (300+ rows) | TXT | None |
+| [PhishTank Verified Phishing](https://phishtank.org/) | Online | 162 ms | - | HTML page | JSON, CSV, XML | Optional (free key recommended) |
+| [CERT.pl Phishing Warning List](https://cert.pl/en/warning-list/) | Online | 647 ms | 2026-12-04 14:10 UTC | OK (3097+ rows) | TXT, JSON, CSV | None |
+| [Phishing.Database Active Domains](https://github.com/Phishing-Database/Phishing.Database) | Online | 35 ms | - | OK (2325+ rows) | TXT | None |
+| [Phishing Army Blocklist](https://phishing.army/) | Online | 89 ms | 2026-12-04 14:01 UTC | OK (2958+ rows) | TXT | None |
+| [HaGeZi Threat Intelligence Feeds (Mini)](https://github.com/hagezi/dns-blocklists) | Online | 13 ms | - | OK (2219+ rows) | TXT, RPZ, Hosts | None |
+| [StevenBlack Malware & Adware Hosts](https://github.com/StevenBlack/hosts) | Online | 22 ms | - | OK (2116+ rows) | Hosts, TXT | None |
+| [ThreatView.io Malicious Domains](https://threatview.io/) | Online | 541 ms | 2026-12-04 03:01 UTC | OK (4016+ rows) | TXT | None |
+| [ThreatView.io High-Confidence IPs](https://threatview.io/) | Online | 540 ms | 2026-12-04 03:01 UTC | OK (4506+ rows) | TXT | None |
+| [ThreatView.io Malware MD5 Hashes](https://threatview.io/) | Online | 350 ms | 2026-12-04 03:01 UTC | OK (73+ rows) | TXT | None |
+| [Malicious IP (romainmarcoux 40k)](https://github.com/romainmarcoux/malicious-ip) | Online | 18 ms | - | OK (4475+ rows) | TXT | None |
+| [CIRCL OSINT MISP Feed](https://www.circl.lu/doc/misp/feed-osint/) | Online | 562 ms | 2026-12-04 13:52 UTC | JSON stream | MISP JSON | None |
+| [Botvrij.eu IOC Lists](https://www.botvrij.eu/) | Online | 116 ms | 2026-02-03 07:58 UTC | OK (4+ rows) | TXT, MISP JSON | None |
+| [TweetFeed Live IOCs](https://tweetfeed.live/) | Online | 155 ms | 2026-12-04 13:30 UTC | Valid JSON | JSON, CSV | None |
+| [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Online | 94 ms | 2026-12-03 17:50 UTC | JSON stream | JSON, CSV | None |
+| [FIRST EPSS Probability Feed](https://www.first.org/epss/) | Online | 12 ms | - | Valid JSON | JSON, CSV | None |
+| [NIST NVD CVE API 2.0](https://nvd.nist.gov/developers/vulnerabilities) | Online | 5047 ms | - | Valid JSON | JSON | Optional (higher quota) |
+| [OSV.dev Vulnerability API](https://osv.dev/) | Online | 72 ms | - | Valid JSON | JSON | None |
+| [Shodan InternetDB API](https://internetdb.shodan.io/) | Online | 34 ms | 2026-12-04 02:40 UTC | Valid JSON | JSON | None |
+| [GreyNoise Community API](https://docs.greynoise.io/reference/get_v3-community-ip) | Online (Auth/Rate-Limit) | 8 ms | - | HTTP 401 | JSON | Optional (free key for 50/wk) |
+| [Ransomware.live Victims API](https://www.ransomware.live/) | Online | 431 ms | - | JSON stream | JSON, RSS | None (public endpoints) |
+| [MITRE ATT&CK Enterprise STIX](https://attack.mitre.org/) | Online | 12 ms | - | Valid JSON | STIX, JSON | None |
+| [Malpedia Public API](https://malpedia.caad.fkie.fraunhofer.de/) | Online | 14086 ms | - | Valid JSON | JSON, YARA | None (metadata) / Vetted (samples) |
+| [YARAify (abuse.ch)](https://yaraify.abuse.ch/) | Online | 140 ms | - | HTML page | JSON, YARA | Free Auth-Key for API |
+| [Proofpoint Emerging Threats Open Rules](https://rules.emergingthreats.net/open/) | Online | 10 ms | 2026-12-04 02:40 UTC | OK (1+ rows) | Suricata, Snort | None |
 <!-- END:FEED_STATUS -->
 
 ## Threat intelligence platforms
