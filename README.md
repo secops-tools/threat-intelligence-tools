@@ -3,7 +3,7 @@
 A directory of threat intelligence tools, platforms, APIs, and feeds for security engineers, SOC analysts, and system administrators. Each entry lists supported data formats (JSON, CSV, STIX, TAXII, MISP), API key requirements, free tier limits, commercial use terms, integrations, and self-hosting options.
 
 <!-- START:STATS -->
-Catalog size: 106 threat intelligence tools, 18 threat intelligence platforms, and 52 threat intelligence feeds (51/52 feeds reachable as of 2026-12-22 13:19 UTC).
+Catalog size: 107 threat intelligence tools, 18 threat intelligence platforms, and 52 threat intelligence feeds (51/52 feeds reachable as of 2026-12-22 13:19 UTC).
 <!-- END:STATS -->
 
 ## Quick comparison of popular threat intelligence tools
@@ -193,6 +193,7 @@ Every tool listed below is grouped by its primary job. Commercial use reflects t
 | [OWASP Amass](https://github.com/owasp-amass/amass) | Open source | Attack surface mapping and passive/active subdomain and ASN enumeration | JSON, TXT | Optional per data source | Unlimited (local) | Yes | Yes |
 | [SecurityTrails](https://securitytrails.com/) | API / SaaS | Historical DNS, WHOIS, and associated domain lookups for infrastructure tracking | JSON | Required | 50 API queries/month | Paid only | No |
 | [DomainTools Iris](https://www.domaintools.com/products/iris-investigate/) | Enterprise / API | Domain risk scoring, passive DNS, and WHOIS pivoting for adversary infrastructure | JSON, CSV | Required | No free API tier | Paid only | No |
+| [WhoisFreaks](https://whoisfreaks.com/) | API / SaaS | WHOIS history, reverse WHOIS, DNS history, and subdomain lookups for infrastructure pivoting | JSON, XML, CSV | Required | 500 free credits (one-time) | Yes | No |
 | [Microsoft Defender Threat Intelligence](https://ti.defender.microsoft.com/) | API / SaaS | Passive DNS, SSL certificates, trackers, and host pairs (formerly RiskIQ PassiveTotal) | JSON | Required for API | Free community web access | Paid for API | No |
 | [Silent Push](https://www.silentpush.com/) | API / SaaS | Pre-attack infrastructure fingerprinting using DNS, web content, and ASN patterns | JSON, STIX | Required | Community Edition available | Paid only | No |
 | [Validin](https://www.validin.com/) | API / SaaS | Passive DNS, virtual host, and HTTP response pivoting for threat hunting | JSON, CSV | Required for API | Free community tier | Paid for commercial API | No |

@@ -1089,6 +1089,30 @@
     "featured": false
   },
   {
+    "name": "WhoisFreaks",
+    "url": "https://whoisfreaks.com/",
+    "category": "OSINT & Infrastructure Pivot",
+    "purpose": "WHOIS history, reverse WHOIS, DNS history, and subdomain lookups for infrastructure pivoting",
+    "product_type": "API / SaaS",
+    "formats": [
+      "JSON",
+      "XML",
+      "CSV"
+    ],
+    "api_key": "Required",
+    "free_limits": "500 free credits (one-time)",
+    "license": "Proprietary",
+    "commercial_use": "Yes",
+    "integrations": [
+      "Sentinel",
+      "MISP",
+      "OpenCTI",
+      "Elastic"
+    ],
+    "self_hosted": false,
+    "featured": false
+  },
+  {
     "name": "Microsoft Defender Threat Intelligence",
     "url": "https://ti.defender.microsoft.com/",
     "category": "OSINT & Infrastructure Pivot",
